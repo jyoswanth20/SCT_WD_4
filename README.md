@@ -1,4 +1,4 @@
-# 📝 SCT_WD_4
+# 📝 To Do List Application
 
 A modern and responsive **To-Do Web Application** built using **HTML, CSS, and JavaScript**. This application helps users efficiently manage their daily tasks by allowing them to add, edit, delete, organize, and track tasks with date and time support.
 
